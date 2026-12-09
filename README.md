@@ -22,3 +22,7 @@ Aracam has been industry-hardened to reliably enter CCSM each and every time.
 𝗉𝗋𝗂𝗇𝗍𝖾𝗋! (𝖴𝗌𝖾 𝗌𝗅𝗈𝗍 𝟣). 𝖱𝖾𝖻𝗈𝗈𝗍 𝗍𝗈 𝖾𝗑𝗂𝗍 𝖢𝖢𝖲𝖬 𝖺𝗇𝖽 𝗉𝗋𝗂𝗇𝗍 𝗆𝗈𝗋𝖾 𝖢𝗁𝗋𝗂𝗌𝗍𝗆𝖺𝗌 𝖼𝖺𝗋𝖽𝗌!
 
 𝖠𝗋𝖺𝖼𝖺𝗆 𝗁𝖺𝗌 𝖻𝖾𝖾𝗇 𝗂𝗇𝖽𝗎𝗌𝗍𝗋𝗒-𝗁𝖺𝗋𝖽𝖾𝗇𝖾𝖽 𝗍𝗈 𝗋𝖾𝗅𝗂𝖺𝖻𝗅𝗒 𝖾𝗇𝗍𝖾𝗋 𝖢𝖢𝖲𝖬 𝖾𝖺𝖼𝗁 𝖺𝗇𝖽 𝖾𝗏𝖾𝗋𝗒 𝗍𝗂𝗆𝖾.
+
+<img src="images/mcya2p.jpg"
+           alt="What are you looking at?"
+           width="400">

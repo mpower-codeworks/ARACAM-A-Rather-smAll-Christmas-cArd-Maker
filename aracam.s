@@ -28,13 +28,13 @@ print_message:
     dex                 ;; work backwards
     bpl print_message   ;; loop till negative
 
-    ldx #0              ;; start at first character
+    ldx #0              ;; start at first char
 
 print_string:
     lda $0200,x         ;; load char from input string
     beq print_done      ;; stop at $00
     jsr $FDED           ;; COUT
-    inx                 ;; next character
+    inx                 ;; next char
     jmp print_string    ;; run it again
 
 print_done:
